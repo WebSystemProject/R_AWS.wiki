@@ -395,34 +395,8 @@ https://www.youtube.com/watch?v=I8G6MynMPTU
 
 
 
-## SECTION 5) Special Issue 1
-
-###  What happens when an instance stops running?
-
-When the instance stops running we may loose our data.
-
-###  Solution:
-
-
-#### AWS EC2 instance's image creation
-AWS EC2 instance's image help to create and deploy copy of existing EC2 instance
-for load balancing when one instance has fault or under heavy load of traffic.
-New EC2 instance creation from AWS EC2 instance's image follow normal flow of Instance creation after Step #4 mentioned below and it already has SW deployed for instance from which image is created & ready to run.
-
-1. Go to EC2 instance, select the EC2 instance.
-
-2. Right click on the Instance and then go to "Image and Templates" and select "Create image".
-![screenshot image](screenshot/30.png)
-
-3. Enter "Image Name" and "Image description" and click create to create image
-![screenshot image](screenshot/31.png)
-
-4. Select "AMIs" in Left Side selection link to view and launch instance of newely created image. To launch EC2 instance creation from images - select image box and click Launch and follow normal EC2 instance creation flow.
-![screenshot image](screenshot/33.png)
-
-
-
-### SECTION 6) Special Issue 2
+## SECTION 5) 
+Special Issue 1
 
 #### What happens when reboot instance & what can you do?
 
@@ -461,7 +435,6 @@ Also on Left side selection panel select "Elastic IPs" to see details of Elastic
 ![screenshot image](screenshot/39.png)
 ![screenshot image](screenshot/40.png)
 
-###### PhotoSite Images taken from - http://borg.csueastbay.edu/~grewe/CS651/ProjectR_AWS_PART1TIPS.html
 
 
 
