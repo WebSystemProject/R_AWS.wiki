@@ -103,11 +103,6 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 	 * Actions: GetObject
 	 * Paste bucket ARN followed by /* .
 	 * Click Add Statement.
-	 ![screenshot image](screenshot/S3_3.png)
-	 * Click Genrate Policy. 
-	 * Copy Json.
-	 * Go to Bucket Policy and paste Json in the policy section. 
-	 * Click save.
 
 ![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(58).png)
 
