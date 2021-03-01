@@ -6,7 +6,7 @@
 - [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#Containerizing-the-Ruby-on-Rails-Application)
 - [Docker Image](https://github.com/WebSystemProject/R_AWS/wiki#docker-image)
-- [Building Docker Image/Running on Local Machine](https://github.com/WebSystemProject/R_AWS/wiki#Building-Docker-Image/Running-on-Local-Machine)
+- [Building Docker Image and Running on Local Machine](https://github.com/WebSystemProject/R_AWS/wiki#Building-Docker-Image-and-Running-on-Local-Machine)
 - [Elastic Cloud 2 Instance Creation](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-Cloud-2-Instance-Creation)
 - [Deploying the Docker on Newly Created Instance](https://github.com/WebSystemProject/R_AWS/wiki#Deploying-the-Docker-on-Newly-Created-Instance)
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-instance-running-photosite-access)
@@ -148,7 +148,7 @@ Click on index #4 and it will open new page. This will shows images, comments po
 2. After creating the repository, it will show docker push command for this repository. 
 ![screenshot image](screenshot/2.png)
 
-#### Building Docker Image/Running on Local Machine
+#### Building Docker Image and Running on Local Machine
 
 1. Add docker file in Ruby Mine IDE project of PhotoSite.
 This file contains ruby version used and different SW like yarn, nodejs, bundle, gem etc installation instruction needed to create docker image.
