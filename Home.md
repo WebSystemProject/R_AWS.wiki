@@ -1,9 +1,9 @@
 # PhotoSite Application Running on AWS in Docker
 
-- [Introduction](https://github.com/WebSystemProject/R_AWS/wiki#section-1-introduction-and-purpose)
+- [Introduction](https://github.com/WebSystemProject/R_AWS/wiki#section-1-introduction)
 - [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#aws-s3-bucke)
-- [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#steps-followed-to-create-ruby-on-rails-application)
-- [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#steps-followed-to-create-ruby-on-rails-application)
+- [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
+- [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#docker-container)
 - [Docker Image](https://github.com/WebSystemProject/R_AWS/wiki#docker-image)
 - [Building Docker Image/Running on Local Machine](https://github.com/WebSystemProject/R_AWS/wiki#create-docker-image)
@@ -16,7 +16,7 @@
 - [PhotoSite Image Used Reference](https://github.com/WebSystemProject/R_AWS/wiki#photosite-images-taken-from---httpborgcsueastbayedugrewecs651projectr_aws_part1tipshtml)
 
 
-## Section 1 Introduction and Purpose
+## Section 1 Introduction
 
 ### Introduction 
 * This is  a simple Photo sharing application made on Ruby on Rails. User can view photos, comments, etc. by clicking on the name link.
@@ -68,7 +68,7 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 8. In Properties section you can see the Object URL.
 
 
-### Steps Followed to Create Ruby on Rails Application.
+### Follow these steps to Create RoR Application.
  *  Create a new Rails application project .
  
         New Project -> Rails -> application -> add Ruby SDK and Rails version. For database select sqlite3. Click Create.
@@ -384,7 +384,7 @@ Click on index #4 and it will open new page. This will shows images, comments po
 ![screenshot image](screenshot/29.png)
 
 
-## SECTION 3) This application is working properly end to end. No open issue is present.
+## SECTION 3) The Application is running smoothly.
 
 
 
@@ -395,8 +395,7 @@ https://www.youtube.com
 
 
 
-## SECTION 5) 
-Special Issue 1
+## SECTION 5) Special Issue 1
 
 #### What happens when reboot instance & what can you do?
 
