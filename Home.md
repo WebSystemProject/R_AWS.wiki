@@ -174,6 +174,16 @@ This will create following migrations.
 
  		rails db:migrate
 
+* The model and controller are generated Now We'll write Code in Views. Views are the HTML+CSS+JS which will be rendered to user in frontend.
+
+* User List View
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(64).png)
+
+* Photo View
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(65).png)
+
 ### Run PhotoSite application locally using Ruby Mine IDE
 1. Run this Git project using Ruby Mine IDE. This will start server in listening mode.
 
