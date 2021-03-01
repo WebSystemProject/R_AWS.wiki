@@ -13,7 +13,7 @@
 - [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#SECTION-3-The-Application-is-running-smoothly.)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
 - [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
-- [Image Reference] (http://unsample.net/)
+- [Image Reference](https://github.com/WebSystemProject/R_AWS/wiki#Application-Images-Reference)
 
 
 ## Section 1 Introduction
@@ -434,4 +434,6 @@ Also on Left side selection panel select "Elastic IPs" to see details of Elastic
 ![screenshot image](screenshot/39.png)
 ![screenshot image](screenshot/40.png)
 
-###### Application Images reference - http://unsample.net/
+###### Application Images reference
+
+http://unsample.net/
