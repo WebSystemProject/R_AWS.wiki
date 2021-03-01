@@ -193,12 +193,6 @@ Click on index #4 and it will open new page. This will shows images, comments po
 ![screenshot image](screenshot/8.png)
 ![screenshot image](screenshot/9.png)
 
-
-  
-     
- 
-
-
 #### Containerizing the Ruby on Rails Application
 
 * First, we create application on local device such as laptops/computers. Then, docker is used to create image of local Ruby on Rails application. Then, this image is used by AWS EC2 instance. 
