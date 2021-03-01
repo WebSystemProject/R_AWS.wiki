@@ -1,7 +1,7 @@
 # PhotoSite Application Running on AWS in Docker
 
 - [Introduction](https://github.com/WebSystemProject/R_AWS/wiki#section-1-introduction)
-- [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#aws-s3-bucke)
+- [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#aws-s3-bucket)
 - [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#docker-container)
