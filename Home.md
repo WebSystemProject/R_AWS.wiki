@@ -10,7 +10,7 @@
 - [Elastic Cloud 2 Instance Creation](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-Cloud-2-Instance-Creation)
 - [Deploying the Docker on Newly Created Instance](https://github.com/WebSystemProject/R_AWS/wiki#Deploying-the-Docker-on-Newly-Created-Instance)
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-instance-running-photosite-access)
-- [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#SECTION-3--The-Application-is-running-smoothly)
+- [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#SECTION-3-The-Application-is-running-smoothly.)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
 - [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
 - [Image Reference] (http://unsample.net/)
@@ -384,7 +384,7 @@ Click on index #4 and it will open new page. This will shows images, comments po
 ![screenshot image](screenshot/29.png)
 
 
-## SECTION 3) The Application is running smoothly
+## SECTION 3) The Application is running smoothly.
 
 
 
