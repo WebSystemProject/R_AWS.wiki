@@ -198,14 +198,11 @@ This will create following migrations.
 
 #### Containerizing the Ruby on Rails Application
 
-* First, we create application on local device such as laptops/computers. Then, docker is used to create image of local Ruby on Rails application. Then, this image is used by AWS EC2 instance. 
+**What is Docker**
 
- Docker is used to create image because it reduces the burden of installing each and every dependencies of application seperately. The image created by docker can directly be deployed by AWS EC2 instance.
- 
- To create a docker image of our application we need to add the docker file and docker-compose.yml file in our local Ruby on Rails Application. Then, we need to create a repository in Docker Hub. After creating the repository, we will create a  docker image of our application. This image is used by EC2 instance.
- 
- Further details about docker is given below.
+When we run the application local machine, we install dependencies related to application to make it running on local machine. but when we deploy this application on cloud we need to again install the dependencies there. To Solve this issue we create a image file on local machine which is having all the dependencies installed. Then we deploy this image to Cloud. Now we don't need to install anything on the cloud. We just have to run this image. This image is called docker image.
 
+We'll create this image and will upload this image on docker hub (Which is the official repository hub of docker images). Then We'll pull this image on our EC2 instance and run it over there.
 
 ## SECTION 2) Demonstration of Application working successfully deployed via Docker & runs
 
