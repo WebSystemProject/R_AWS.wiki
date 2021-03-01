@@ -101,7 +101,7 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 	 * Select Policy type: S3 bucket Policy.
 	 * Effect: Allow
 	 * Actions: GetObject
-	 * Paste bucket ARN followed by /* .
+	 * Paste bucket ARN and add /* after this so the access is applied to all photos .
 	 * Click Add Statement.
 
 ![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(58).png)
@@ -110,7 +110,7 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 ![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(55).png)
 
-* Copy this JSON To Policy and add (/*) after resource name and Click Save.
+* Copy this JSON To Policy and Click Save.
  
 9. In Properties section you can see the Object URL.
 
