@@ -95,7 +95,6 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 ![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(53).png)
 
-
 7. Now fill the details in following fields 
 
 	 * Select Policy type: S3 bucket Policy.
@@ -111,22 +110,40 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 ![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(55).png)
 
 * Copy this JSON To Policy and Click Save.
- 
-9. In Properties section you can see the Object URL.
 
 ### Follow these steps to Create RoR Application.
- *  Create a new Rails application project .
+ *  Create a new RoR Project.
  
-        New Project -> Rails -> application -> add Ruby SDK and Rails version. For database select sqlite3. Click Create.
- * Create three models for user, photo and comment.
+        New Project -> Rails -> application -> Select Rails Version. For database select postgres. Click Create.
 
+ * Now We'll create the Controller and Views for Application
+1. Photo
+2. Comment
+3. ListUser
  
- 		Go to Tools -> Run Rails Generator -> Name the model.
+ 		Select Tools -> Run Rails Generator -> Type Controller followed by Model Names.
+
+It will generate the model as well as the views for the application
+
+![Create Controller](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(38).png)
+
+![Create Controller](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(39).png)
+
+![Create Controller](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(40).png)
  	
- * Go to
- 
- 		db->migrate 
- You will see files generated corresponding to the user, photo and comment. Add the columns you want to add in the database and specify their data type. 
+ * Now We'll create the Model in Database for Application
+
+                Select Tools -> Run Rails Generator -> Type Model Names followed by Model Names.
+
+![Create Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(59).png)
+
+1. Usercomment
+2. Userphoto
+3. Userlist
+
+                db->migrate
+
+Now It will generate Model Files which will be used to fetch the data from database and then render the views to the user.
  
  *  Create a new data migration file load_data which will have pre configured data. ( This data file is taken from Professor's website )
  To add this file go to 
