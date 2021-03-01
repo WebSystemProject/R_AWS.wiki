@@ -223,7 +223,7 @@ To Build the docker image we need two files.
 1. Dockerfile (Main File)
 Create the Dockerfile and fill the details according to project requirement. This file is mainly responsible for all the dependencies as well image building.
 
-![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(73).png)
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(79).png)
 
 2. docker-compose.yml (Services File)
 This file is responsible for services running on application like database and server
