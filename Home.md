@@ -192,9 +192,9 @@ This will create following migrations.
 
 2. It will Start a Rails web server in the application and will be listening the incoming connection on port 3000.
 
-![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(68).png)
-![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(69).png)
-![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(70).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(68).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(69).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(70).png)
 
 #### Containerizing the Ruby on Rails Application
 
@@ -204,83 +204,68 @@ When we run the application local machine, we install dependencies related to ap
 
 We'll create this image and will upload this image on docker hub (Which is the official repository hub of docker images). Then We'll pull this image on our EC2 instance and run it over there.
 
-## SECTION 2) Demonstration of Application working successfully deployed via Docker & runs
+## SECTION 2) Building the docker image and hosting this image on docker hub. Then running this application through docker.
 
-### Docker Image
+#### Create a repository to host docker image in docker hub
 
-#### Create a repository in Docker Hub
+1. Select Create Repository and fill the details like repository name and description. Select the repository visibility to public.
 
-1. Click on create the repository and Enter the repository name, it's description. 
-![screenshot image](screenshot/1.png)
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(71).png)
 
-2. After creating the repository, it will show docker push command for this repository. 
-![screenshot image](screenshot/2.png)
+2. Repository Description Like Pull commands.
 
-#### Building Docker Image and Running on Local Machine
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(72).png)
 
-1. Add docker file in Ruby Mine IDE project of PhotoSite.
-This file contains ruby version used and different SW like yarn, nodejs, bundle, gem etc installation instruction needed to create docker image.
-![screenshot image](screenshot/3.png)
+#### Building Docker Image and Running it.
 
-2. Add docker-compose.yml file in the project.
-This file contanis version and rails server port information.
-![screenshot image](screenshot/4.png)
+To Build the docker image we need two files.
 
-3. Go to PhotoSite folder using Terminal where docker file is present and Run command
+1. Dockerfile (Main File)
+Create the Dockerfile and fill the details according to project requirement. This file is mainly responsible for all the dependencies as well image building.
 
-		docker build -t photosite:docker . 
-to build and generate docker image with name "photosite" and TAG "docker"
- ![screenshot image](screenshot/5.png)
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(73).png)
 
-4. Run docker image based PhotoSite app on local laptop
-using command 
+2. docker-compose.yml (Services File)
+This file is responsible for services running on application like database and server
 
-		docker run -it -p 3000:3000 photosite:docker 
-This will start server in listening mode.
-![screenshot image](screenshot/6.png)
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(74).png)
 
-5. While running docker if you face error "Your Yarn packages are out of date!"
- Run 
+3. Now Go to terminal and run the following command
 
-		rm -rf node_modules/
-  Then Go to step #3 and start again
-		
+		docker build -t project:docker .
 
-6. Open "http://localhost:3000/user/index" PhotoSite URL in browser. This shows PhotoSite app's HOME page.
-Click on index #4 and it will open new page. This will shows images, comments posted with date & time.
-![screenshot image](screenshot/7.png)
-![screenshot image](screenshot/8.png)
-![screenshot image](screenshot/9.png)
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(75).png)
 
-7. Check docker images created after build using command 
+3. It will build a docker images which we'll check with following command
 
-		docker images
-![screenshot image](screenshot/10.png)
+               docker images
 
-8. Tag the docker image for upload using command 
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(76).png)
+ 
 
-		docker tag photosite:docker singhpayalcsu/photosite_docker 
-and check the image name after tagging using command 
+4. Now We'll run this image on local system 
 
-		docker images
-![screenshot image](screenshot/11.png)
+		docker run -p 3000:3000 -it project:docker 
 
-9. Upload docker image to docker hub using command 
+![Docker Hub](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(77).png)
 
-		docker push singhpayalcsu/photosite_docker
-![screenshot image](screenshot/12.png)
+Server Starts in listening mode on port 3000 through docker container. Wow We've come so far ! 		
 
-10. Login to Docker Hub website and check "photosite_docker" image is availabel 
-![screenshot image](screenshot/13.png)
+6. To View to home page visit http://localhost:3000/users/index. This will show the list of users and then we can click on the user name to see all the photos uploaded by them.
 
-11. Click on "public view" and it shows docker image pull link
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(68).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(69).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(70).png)
 
+7. Now we'll tag this image to docker hub and then will push this image to dockerhub. 
 
-		docker pull singhpayalcsu/photosite_docker
-	 		
-Use this command to download docker image
-![screenshot image](screenshot/14.png)
+		docker tag project:docker manoharsingh1025/raws
 
+8. Now hit the push command to host this image on dockerhub
+
+		docker push manoharsingh1025/raws
+
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(78).png)
 
 ### AWS EC2 
 
