@@ -184,14 +184,17 @@ This will create following migrations.
 
 ![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(65).png)
 
-### Run PhotoSite application locally using Ruby Mine IDE
-1. Run this Git project using Ruby Mine IDE. This will start server in listening mode.
+### Now We'll run this project on local machine.
 
-2. Open "http://localhost:3000/user/index" PhotoSite URL in browser. This shows PhotoSite app's HOME page.
-Click on index #4 and it will open new page. This will shows images, comments posted with date & time.
-![screenshot image](screenshot/7.png)
-![screenshot image](screenshot/8.png)
-![screenshot image](screenshot/9.png)
+1. Click Shift+F10 Or Run Button
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(67).png)
+
+2. It will Start a Rails web server in the application and will be listening the incoming connection on port 3000.
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(68).png)
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(69).png)
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(70).png)
 
 #### Containerizing the Ruby on Rails Application
 
