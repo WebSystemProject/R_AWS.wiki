@@ -67,9 +67,36 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 ![Make Image Public](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(47).png)
 
-5. Go to Bucket Policy. Click Policy genrator.
+5. Now We'll generate Bucket Policy. Select Bucket -> Permissions -> Bucket Policy -> Policy Generator
 
-6. A new window will appear. 
+6. But before generation policy We need IAM Role created for our EC2 instance.
+
+* Go to services -> IAM -> Roles -> Create Role
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(48).png)
+
+* Select EC2 Services.
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(49).png)
+
+* Then Select AmazonS3ReadOnlyAccess / AmazonS3FullAccess
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(50).png)
+
+* Now Fill Role Name and Click Create Role
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(51).png)
+
+* Now Go to S3 Instance and attach this IAM role to that instance. Instance -> Actions -> Security -> Modify IAM Roles
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(52).png)
+
+* Now Click Save
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(53).png)
+
+
+7. Now fill the details in following fields 
 
 	 * Select Policy type: S3 bucket Policy.
 	 * Effect: Allow
@@ -82,13 +109,15 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 	 * Go to Bucket Policy and paste Json in the policy section. 
 	 * Click save.
 
-![screenshot image](screenshot/S3_4.png)
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(58).png)
+
+* Click Generate Policy 
+
+![Create New Role](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(55).png)
+
+* Copy this JSON To Policy and add (/*) after resource name and Click Save.
  
-7. Go to Objects tab. Click on the file.
-
-![screenshot image](screenshot/S3_5.png)
-
-8. In Properties section you can see the Object URL.
+9. In Properties section you can see the Object URL.
 
 ### Follow these steps to Create RoR Application.
  *  Create a new Rails application project .
