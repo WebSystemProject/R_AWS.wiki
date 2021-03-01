@@ -44,8 +44,6 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 1. In AWS management Console click on S3.
 2. Click on Create bucket.
-![screenshot image](raw/main/ImageShot/Screenshot%20(35).png)
-
 ![Create Bucket](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(35).png)
 
 3. Click Upload. Upload file/files you want to add to S3 Bucket.
