@@ -149,11 +149,11 @@ Now in the models we'll define the relation between models.
 
 ![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(60).png)
 
-2. Photo is parent to Comment
+2. User is parent to Comment
 
 ![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(61).png)
 
-3. User is parent to Comment
+3. Photo is parent to Comment
 
 ![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(62).png)
 
@@ -162,29 +162,17 @@ Now in the models we'll define the relation between models.
  
  		Tools-> Run Rails Generator -> Migration File name followed by Migration. 
 
- Now you can see there are four migration files in db -> migrate.
- * Now Run the migration file by the following command RubyMine IDE: 
+1. Adding Foreign Key to User Comment
+2. Adding Photo to Comment
+3. Adding User to Comment
 
- 		Tools->Run Rake Task -> db:migrate
-  * Now to view tables :
-     1. Go to Databses in the right.
-     2. Click on + symbol.
-     ![screenshot image](screenshot/db_1.png)
-     3. Go to import data sources.
-     
-     4. Click SQLite
-     5. Click Create.
-     6. To view go to
-     
-     			databases -> Rails PhotoSite development -> schemas -> main -> click users
-![screenshot image](screenshot/db_2.png)
-* Create two controllers for user, and photo.
-* Go to views and crete index.html.erb file for photo and user.
-* Go to folder 
+This will create following migrations. 
 
-		views -> photo -> index.html.erb. Add the path of S3 bucket URL which contains image. 
-![screenshot image](screenshot/erb_1.png).
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(63).png)
 
+ * Now Run the migration. Run the following command: 
+
+ 		rails db:migrate
 
 ### Run PhotoSite application locally using Ruby Mine IDE
 1. Run this Git project using Ruby Mine IDE. This will start server in listening mode.
