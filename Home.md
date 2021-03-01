@@ -19,10 +19,17 @@
 ## Section 1 Introduction
 
 ### Introduction 
-* This is  a simple Photo sharing application made on Ruby on Rails. User can view photos, comments, etc. by clicking on the name link.
-This application has comment section which has pre entered data using SQLite database. The images used for this application is stored in S3 bucket. Docker image of this project created and stored on Docker Hub. This application is deployed and run on AWS EC2 instance using docker image from Docker Hub.
-EC2 instance support Elastic IP address so, that EC2 instance Start and Stop Instance doesn't change public IP addess for access of PhotoSharing application.
-This EC2 instance has image copy saved so, that when EC2 instance is under heavy load or has failure copy is this EC2 instance can be luanched for load balancing without need to PhotoSite Software deployment again and quickly.
+* This Application is build on Rails Framework of Ruby Programming language. This application mainly contains two web pages which are given below :- 
+1. User List
+* This shows the list of users registered on the application. Their names will be href links. By clicking the link users can see the photos uploaded by specific user.
+2. User Photo List
+* This shows the list of photos uploaded by the user. This will have a comment section also under the images uploaded by user. In comment section there are three Values
+1. User Comment 
+2. User Picture
+3. Comment Date
+
+* By clicking the username (who created the comment), The photo list page will be opened for that user.
+
 
 
 YouTube URL Link - https://www.youtube.com
