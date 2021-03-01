@@ -141,14 +141,27 @@ It will generate the model as well as the views for the application
 2. Userphoto
 3. Userlist
 
-                db->migrate
-
 Now It will generate Model Files which will be used to fetch the data from database and then render the views to the user.
+
+Now in the models we'll define the relation between models.
+
+1. Comments belongs to Photo as well as User
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(60).png)
+
+2. Photo is parent to Comment
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(61).png)
+
+3. User is parent to Comment
+
+![Relation Model](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(62).png)
+
  
- *  Create a new data migration file load_data which will have pre configured data. ( This data file is taken from Professor's website )
- To add this file go to 
+* Now We'll create some migration files for our database relations.
  
- 		Tools-> Run Rails Generator -> migration and name it load_data. 
+ 		Tools-> Run Rails Generator -> Migration File name followed by Migration. 
+
  Now you can see there are four migration files in db -> migrate.
  * Now Run the migration file by the following command RubyMine IDE: 
 
