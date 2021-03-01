@@ -19,7 +19,7 @@
 ## Section 1 Introduction
 
 ### Introduction 
-* This Application is build on Rails Framework of Ruby Programming language. This application mainly contains two web pages which are given below :- 
+* This Application is build on Rails Framework of Ruby Programming language. We've used the docker container to host this application on AWS EC2 (Amazon Web Services Elastic Cloud) Instance. All the images used in this project are hosted on the AWS S3 Bucket with public access. This application mainly contains two web pages (Views in Rails) which are given below :- 
 1. User List
 * This shows the list of users registered on the application. Their names will be href links. By clicking the link users can see the photos uploaded by specific user.
 2. User Photo List
@@ -30,8 +30,6 @@
 
 * By clicking the username (who created the comment), The photo list page will be opened for that user.
 
-
-
 YouTube URL Link - https://www.youtube.com
 
 
@@ -41,9 +39,16 @@ GitHub Code Link - https://github.com/WebSystemProject/R_AWS
 GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 
-### Purpose
+### Motivation
 
-* The purpose of this application is to learn basics using hands on exercise of Ruby on Rails application developement, database creation using Rails, AWS S3 storage bucket creation & using that, Docker Hub familiarization, docker image generation, pushing/pulling docker image to/from Docker Hub, AWS EC2 instance creation, deploying application to AWS EC2 (IaaS) and access AWS EC2 instance based running application from public IP. 
+* By following this documentation you'll learn following concepts:- 
+
+1. Ruby on Rails Framework
+2. Database Model in Rails
+3. Docker Containers 
+4. Hosting Docker on EC2
+5. AWS S3 Bucket Configuration as well as Uploading Content
+6. DockerHub Repository Commands
 
 ## Amazon Web Services S3 Bucket
 
