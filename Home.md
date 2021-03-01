@@ -48,9 +48,13 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 ![Create Bucket](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(35).png)
 
 3. Click Upload. Upload file/files you want to add to S3 Bucket.
-![screenshot image](screenshot/S3_2.png)
+
+![Upload Image In Bucket](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(36).png)
+
 4. Go to Permission. If you want to give public access to files click Block-Public Access. Deselect Block all Public Access.
+
 5. Go to Bucket Policy. Click Policy genrator.
+
 6. A new window will appear. 
 
 	 * Select Policy type: S3 bucket Policy.
@@ -63,12 +67,14 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 	 * Copy Json.
 	 * Go to Bucket Policy and paste Json in the policy section. 
 	 * Click save.
+
 ![screenshot image](screenshot/S3_4.png)
  
 7. Go to Objects tab. Click on the file.
-![screenshot image](screenshot/S3_5.png)
-8. In Properties section you can see the Object URL.
 
+![screenshot image](screenshot/S3_5.png)
+
+8. In Properties section you can see the Object URL.
 
 ### Follow these steps to Create RoR Application.
  *  Create a new Rails application project .
