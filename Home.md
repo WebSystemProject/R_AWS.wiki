@@ -4,16 +4,16 @@
 - [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#Amazon-Web-Services-S3-Bucket)
 - [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
-- [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#docker-container)
+- [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#Containerizing-the-Ruby-on-Rails-Application)
 - [Docker Image](https://github.com/WebSystemProject/R_AWS/wiki#docker-image)
-- [Building Docker Image/Running on Local Machine](https://github.com/WebSystemProject/R_AWS/wiki#create-docker-image)
-- [Elastic Cloud 2 Instance Creation](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-instance-creation)
-- [Deploying the Docker on Newly Created Instance](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-deployment-of-photosite-app-using-docker-image)
+- [Building Docker Image/Running on Local Machine](https://github.com/WebSystemProject/R_AWS/wiki#Building-Docker-Image/Running-on-Local-Machine)
+- [Elastic Cloud 2 Instance Creation](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-Cloud-2-Instance-Creation)
+- [Deploying the Docker on Newly Created Instance](https://github.com/WebSystemProject/R_AWS/wiki#Deploying-the-Docker-on-Newly-Created-Instance)
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-instance-running-photosite-access)
-- [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#section-3-this-application-is-working-properly-end-to-end-no-open-issue-is-present)
+- [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#SECTION-3)-The-Application-is-running-smoothly.)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
-- [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#aws-ec2-instances-elastic-ips)
-- [PhotoSite Image Used Reference](https://github.com/WebSystemProject/R_AWS/wiki#photosite-images-taken-from---httpborgcsueastbayedugrewecs651projectr_aws_part1tipshtml)
+- [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
+- [Image Reference] (http://unsample.net/)
 
 
 ## Section 1 Introduction
@@ -125,7 +125,7 @@ Click on index #4 and it will open new page. This will shows images, comments po
  
 
 
-#### Docker Container
+#### Containerizing the Ruby on Rails Application
 
 * First, we create application on local device such as laptops/computers. Then, docker is used to create image of local Ruby on Rails application. Then, this image is used by AWS EC2 instance. 
 
@@ -148,7 +148,7 @@ Click on index #4 and it will open new page. This will shows images, comments po
 2. After creating the repository, it will show docker push command for this repository. 
 ![screenshot image](screenshot/2.png)
 
-#### Create docker image 
+#### Building Docker Image/Running on Local Machine
 
 1. Add docker file in Ruby Mine IDE project of PhotoSite.
 This file contains ruby version used and different SW like yarn, nodejs, bundle, gem etc installation instruction needed to create docker image.
@@ -216,7 +216,7 @@ Use this command to download docker image
 
 ### AWS EC2 
 
-#### AWS EC2 instance creation
+#### Elastic Cloud 2 Instance Creation
 1. Open and Login the AWS EC2 url 
 
 		https://console.aws.amazon.com/ec2/
@@ -283,7 +283,7 @@ and this launches new EC2 instance with this configuration
 		"Connect" and this open "Connect to instance" page with detailed to login EC2 instance and click "SSH Client" Tab for details to access this EC2 instance through Terminal or Putty.
 ![screenshot image](screenshot/18.png)
 
-#### AWS EC2 Deployment of PhotoSite app using Docker Image 
+#### Deploying the Docker on Newly Created Instance
 
 ##### AWS EC2 instance deployment setup for running on "Ubuntu Server 20.04 LTS (HVM)" - 
 1. Open Terminal and go to the folder where 
@@ -404,7 +404,7 @@ When we reboot the instance the IP address changes.
 #### Solution:
 
 
-#### AWS EC2 instance's Elastic IPs
+#### Elastic IP on EC2 Instance
 
 An Elastic IP address is a public IPv4 address. With the help of Elastic IP address we can mask this failure of our instance. This can be done by remapping the address to another instance in our account. Suppose, if our instance does not have a public IP address then, we can associate Elastic IP address  with our instance in order to make it communicate with internet.
 
@@ -434,10 +434,4 @@ Also on Left side selection panel select "Elastic IPs" to see details of Elastic
 ![screenshot image](screenshot/39.png)
 ![screenshot image](screenshot/40.png)
 
-
-
-
-
- 
-
-
+###### Application Images reference - http://unsample.net/
