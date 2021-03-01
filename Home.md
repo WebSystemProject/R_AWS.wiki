@@ -1,7 +1,7 @@
 # PhotoSite Application Running on AWS in Docker
 
 - [Introduction](https://github.com/WebSystemProject/R_AWS/wiki#section-1-introduction)
-- [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#aws-s3-bucket)
+- [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#Amazon Web Services S3 Bucket)
 - [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Running on Local Machine (RubyMine IDE)](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
 - [Containerizing the Ruby on Rails Application](https://github.com/WebSystemProject/R_AWS/wiki#docker-container)
@@ -38,7 +38,7 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 * The purpose of this application is to learn basics using hands on exercise of Ruby on Rails application developement, database creation using Rails, AWS S3 storage bucket creation & using that, Docker Hub familiarization, docker image generation, pushing/pulling docker image to/from Docker Hub, AWS EC2 instance creation, deploying application to AWS EC2 (IaaS) and access AWS EC2 instance based running application from public IP. 
 
-## AWS S3 Bucket
+## Amazon Web Services S3 Bucket
 
 ### Creating and Uploading Images in AWS S3 Bucket
 
