@@ -54,16 +54,18 @@ GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 ### Creating and Uploading Images in AWS S3 Bucket
 
-1. In AWS management Console click on S3.
-2. Click on Create bucket.
+1. Go to AWS Console and Select S3 Bucket.
+2. Now Click on Create bucket.
 
 ![Create Bucket](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(35).png)
 
-3. Click Upload. Upload file/files you want to add to S3 Bucket.
+3. Click Upload Button and Upload all the files.
 
 ![Upload Image In Bucket](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(36).png)
 
-4. Go to Permission. If you want to give public access to files click Block-Public Access. Deselect Block all Public Access.
+4. To give public access to content select image and click make public.
+
+![Make Image Public](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(47).png)
 
 5. Go to Bucket Policy. Click Policy genrator.
 
