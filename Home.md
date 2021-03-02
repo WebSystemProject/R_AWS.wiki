@@ -1,5 +1,6 @@
 # PhotoSite Application Running on AWS in Docker
 
+- [Team Members](https://github.com/WebSystemProject/R_AWS/wiki#Team-Members)
 - [Introduction](https://github.com/WebSystemProject/R_AWS/wiki#section-1-introduction)
 - [Amazon Web Services S3 Bucket](https://github.com/WebSystemProject/R_AWS/wiki#Amazon-Web-Services-S3-Bucket)
 - [Initializing the Ruby on Rails (RoR) Application](https://github.com/WebSystemProject/R_AWS/wiki#Follow-these-steps-to-Create-RoR-Application)
@@ -14,15 +15,13 @@
 - [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
 - [Image Reference](https://github.com/WebSystemProject/R_AWS/wiki#Application-Images-Reference)
 
+## Team Members
 
-## Section 1 Introduction
-
-* _Team Members_
 ### Abhay Tyagi
 ### Vijayalaxmi Patil 
 ### Manohar Singh Rajawat
 
-### Introduction 
+## Section 1 Introduction
 
 * This Application is build on Rails Framework of Ruby Programming language. We've used the docker container to host this application on AWS EC2 (Amazon Web Services Elastic Cloud) Instance. All the images used in this project are hosted on the AWS S3 Bucket with public access. This application mainly contains two web pages (Views in Rails) which are given below :- 
 1. User List
