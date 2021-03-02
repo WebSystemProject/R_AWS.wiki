@@ -23,6 +23,8 @@
 
 ## Section 1) Introduction & Purpose
 
+### Introduction
+
 * This Application is build on Rails Framework of Ruby Programming language. We've used the docker container to host this application on AWS EC2 (Amazon Web Services Elastic Cloud) Instance. All the images used in this project are hosted on the AWS S3 Bucket with public access. This application mainly contains two web pages (Views in Rails) which are given below :- 
 1. User List
 * This shows the list of users registered on the application. Their names will be href links. By clicking the link users can see the photos uploaded by specific user.
