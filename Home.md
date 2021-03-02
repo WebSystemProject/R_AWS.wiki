@@ -396,7 +396,7 @@ https://www.youtube.com
 
 ## SECTION 5) Special Issue 1
 
-#### what happens when an instance stops running?.
+#### what happens when an instance stops running?
 
 
 #### What we can do to overcome this issue:
@@ -405,7 +405,7 @@ https://www.youtube.com
 
 ## SECTION 6) Special Issue 2
 
-#### what happens when you reboot an instance and what can you do?.
+#### what happens when you reboot an instance and what can you do?
 
 The IP Address AWS assigns to the instance was selected from dynamic pool. So it changes automatically once the server restarts.
 
