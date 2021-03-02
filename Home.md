@@ -12,7 +12,8 @@
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
-- [Challenge 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
+- [Issue 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
+- [Issue 2 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
 - [Image Reference](https://github.com/WebSystemProject/R_AWS/wiki#Application-Images-Reference)
 
 ## Team Members
@@ -393,15 +394,22 @@ Now Visit the PUBLICIP:3000/users/index to visit the home page of application. W
 ## SECTION 4)  YouTube URL
 https://www.youtube.com
 
-
 ## SECTION 5) Special Issue 1
 
-#### There will be an issue when you restart the instance.
+#### what happens when an instance stops running?.
+
+
+#### What we can do to overcome this issue:
+
+
+
+## SECTION 6) Special Issue 1
+
+#### what happens when you reboot an instance and what can you do?.
 
 The IP Address AWS assigns to the instance was selected from dynamic pool. So it changes automatically once the server restarts.
 
 #### What we can do to overcome this issue:
-
 
 #### Elastic IP on EC2 Instance
 
