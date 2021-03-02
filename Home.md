@@ -403,7 +403,7 @@ https://www.youtube.com
 
 
 
-## SECTION 6) Special Issue 1
+## SECTION 6) Special Issue 2
 
 #### what happens when you reboot an instance and what can you do?.
 
