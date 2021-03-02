@@ -19,7 +19,7 @@
 
 ### Introduction 
 
-* Team Members
+* _Team Members_
 ### Abhay Tyagi
 ### Vijayalaxmi Patil 
 ### Manohar Singh Rajawat
