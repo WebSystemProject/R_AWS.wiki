@@ -210,7 +210,7 @@ When we run the application local machine, we install dependencies related to ap
 
 We'll create this image and will upload this image on docker hub (Which is the official repository hub of docker images). Then We'll pull this image on our EC2 instance and run it over there.
 
-## 2) Building the docker image and hosting this image on docker hub. Then running this application through docker.
+## Section 2) Building the docker image and hosting this image on docker hub. Then running this application through docker.
 
 #### Create a repository to host docker image in docker hub
 
