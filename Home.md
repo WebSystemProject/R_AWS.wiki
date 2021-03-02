@@ -21,7 +21,7 @@
 ### Vijayalaxmi Patil 
 ### Manohar Singh Rajawat
 
-## Section 1 Introduction
+## Section 1) Introduction & Purpose
 
 * This Application is build on Rails Framework of Ruby Programming language. We've used the docker container to host this application on AWS EC2 (Amazon Web Services Elastic Cloud) Instance. All the images used in this project are hosted on the AWS S3 Bucket with public access. This application mainly contains two web pages (Views in Rails) which are given below :- 
 1. User List
@@ -43,7 +43,7 @@ GitHub Code Link - https://github.com/WebSystemProject/R_AWS
 GitHub Wiki Link - https://github.com/WebSystemProject/R_AWS/wiki
 
 
-### Motivation
+### Purpose
 
 * By following this documentation you'll learn following concepts:- 
 
