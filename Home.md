@@ -267,225 +267,154 @@ Server Starts in listening mode on port 3000 through docker container. Wow We've
 
 ![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(78).png)
 
-### AWS EC2 
+### Amazon Web Services Elastic cloud 2 
 
 #### Elastic Cloud 2 Instance Creation
-1. Open and Login the AWS EC2 url 
+1. Login to Amazon Web Services and Search for EC2
 
-		https://console.aws.amazon.com/ec2/
+2. Now Select Launch Instance
 
-2. Click 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(10).png)
 
-		Launch Instance
+3. It will ask you to select Image Select Ubuntu Server (20.04)
 
-3. Select 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(12).png)
 
-		Free tier only 
-on Left Panel and then select 
+4. Now Select the instance tier t2 -> t2.micro (Free Tier Available) and Click **Review and Launch** It will have all the setting by default like security group and storage etc.
 
-		Ubuntu Server 20.04 LTS (HVM)
-You can also select at this point "Amazon Linux 2 AMI (HVM)". After this select "64-bit (x86)" and click 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(13).png)
 
-		Select
+9. Now Create a Key-Pair to access your instance through ssh (SSH -i Keypair.pem Instanceurl)
 
-4. "Choose an Instance Type" as 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(15).png)
 
-		"t2.micro" and click "Configure Instance Details"
+10. Now Click **Launch Instance**
 
-5. Let "Configure Instance Details" be default and click 
+11. It will take around 2 to 5 minutes to initializing an instance for you.
 
-		"Next:Add Storage"
+12. After the instance is created. Click on the connect box and click SSH Client And copy the string and paste it in your machine's command line
 
-6. Let "Add Storage" be default with 8 GB and click 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(80).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(81).png)
 
-		"Next: Add Tags"
+13. Paste the string in cmd (Windows). Press yes for first time and congratulations you're successfully logged in to your instance.
 
-7. Let "Add Tags" be default and click 
-
-		"Next: Configure Security Group"
-
-8. In "Configure Security Group" page create new security group using 
-
-		"Assign a security group" and name "Security group name:"
-		Add "SSH" Type with source "Anywhere" and then click "Add Rule"
-		Add "Custom TCP Rule" with source "Anywhere" and Port Range 0.
-This is needed to access the PhotoSite link from anywhere once it is deployed on EC2 instance.
-Then click 
-		
-		"Review and Launch".
-![screenshot image](screenshot/15.png)
-
-9. "Review Instance Launch" the configuration details and click 
-
-		"Launch".
-		"Create a new pair key" and add "Key pair name" as 		"photosite_docker" and Download KEY Pair file 		"photosite_docker.pem". This is "private key file" to connect to EC2 instance securely.
-![screenshot image](screenshot/16.png)
-
-10. After this click 
-
-		"Launch Instances" 
-and this launches new EC2 instance with this configuration
-![screenshot image](screenshot/17.png)
-
-11. Wait for few minutes to allow EC2 instance to move to
-
-		"Instance state" "Running" and "Status Check" "2/2 checks passed"
-
-12. After this select the instance and click 
-
-		"Connect" and this open "Connect to instance" page with detailed to login EC2 instance and click "SSH Client" Tab for details to access this EC2 instance through Terminal or Putty.
-![screenshot image](screenshot/18.png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(82).png)
 
 #### Deploying the Docker on Newly Created Instance
 
-##### AWS EC2 instance deployment setup for running on "Ubuntu Server 20.04 LTS (HVM)" - 
-1. Open Terminal and go to the folder where 
-
-		"private key file" "photosite_docker.pem" is downloaded or stored. 
-Then Run below command to login to EC2 instance (this command info is from above #12 "SSH Client" Tab)
-
-		chmod 400 photosite_docker.pem
-		
-		ssh -i "photosite_docker.pem" ubuntu@ec2-3-224-158-141.compute-1.amazonaws.com
-![screenshot image](screenshot/20.png)
-
-2. This provides EC2 instance terminal for deployment of PhotoSite app using Docker Image.
-
-3. Run command below command to install docker utility on EC2 instance.
-
+1. After you're logged in to your instance. Run the following command in the terminal to update the advance packet manager repositories.
 
 		sudo apt-get update
 
-4. Run
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(19).png)
+
+4. Then We'll run the following command to install the required packages on EC2 instance.
 
 		sudo apt-get install     apt-transport-https     ca-certificates     curl     gnupg-agent     software-properties-common
-![screenshot image](screenshot/23.png)
 
-5. Run 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(20).png)
+
+5. Then Run the curl command to get the PGP public key and add this key to your EC2 Instance. This PGP(GPG) key is used to validate the images on the repository.
 
 		curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
-6. Run 
+6. Now We'll add the fingerprint by running the following command
 
 		sudo apt-key fingerprint 0EBFCD88
 
-7. Run
+7. To add the repository we'll run following command
 
 		sudo add-apt-repository    "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" 
    
-8. Run
+8. Finally run this command to update the repository
 
 		sudo apt-get update
 
-9. Run
+9. Now the repositories are updated, we can install the docker.
 
 		sudo apt-get install docker-ce docker-ce-cli containerd.io
-![screenshot image](screenshot/24.png)
 
-10. Run
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(21).png)
+
+10. This command will give you options to select which docker version you want to install on the instance.
 
 		apt-cache madison docker-ce
 
-11. Run
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(83).png)
 
-		sudo apt-get install docker-ce=5:20.10.3~3-0~ubuntu-focal docker-ce-cli=5:20.10.3~3-0~ubuntu-focal containerd.io
-![screenshot image](screenshot/25.png)
+11. Now Select the Version and add this to following command to install that version.
 
-##### AWS EC2 instance deployment setup for running on "Amazon Linux 2 AMI (HVM)" -
+		sudo apt-get install docker-ce=5:20.10.4~3-0~ubuntu-focal docker-ce-cli=5:20.10.4~3-0~ubuntu-focal containerd.io
 
-1. Open Terminal and go to the folder where "private key file" "photosite_docker.pem" is downloaded or stored. Then Run below command to login to EC2 instance (this command info is from above #12 "SSH Client" Tab)
+##### Deploying Docker to AWS EC2
 
-
-		chmod 400 photosite_docker.pem
-		
-		ssh -i "photosite_docker.pem" ubuntu@ec2-52-23-171-145.compute-1.amazonaws.com
-![screenshot image](screenshot/20.png)
-
-2. This provides EC2 instance terminal for deployment of PhotoSite app using Docker Image.
-
-3. Run command below command to install docker utility on EC2 instance.
-
-4. Run
-
-		sudo yum update -y
-
-5. Run
-
-		sudo yum install docker -y
-
-
-##### AWS EC2 deploymnet of PhotoSite on both "Ubuntu Server 20.04 LTS (HVM)" and "Amazon Linux 2 AMI (HVM)" -
-
-1. Once above setup for deployment done for "Ubuntu Server 20.04 LTS (HVM)" and "Amazon Linux 2 AMI (HVM)", Run below command
-
-2. To start docker service on EC2 instance 
+1. To start docker service on EC2 instance 
 
 		sudo service docker start
 
-3. To install and run docker image of PhotoSite 
+2. Pull the docker image on EC2 instance 
 
-		sudo docker run -it -p 3000:3000 singhpayalcsu/photosite_docker 
-This will install PhotoSite from Docker Hub if not install and then run the PhotoSite.
-This will start PhotoSite server in listening mode.
-![screenshot image](screenshot/26.png)
+		sudo docker pull manoharsingh1025/raws
 
-##### AWS EC2 instance running PhotoSite Access
-1. Open "http://3.224.158.141:3000/user/index" PhotoSite URL in browser. This shows PhotoSite app's HOME page.
-Click on index #4 and it will open new page. This will shows images, comments posted with date & time.
-![screenshot image](screenshot/27.png)
-![screenshot image](screenshot/28.png)
-![screenshot image](screenshot/29.png)
+3. To install and run docker image of Application
 
+		sudo docker run -p 3000:3000 -it manoharsingh1025/raws 
 
-## SECTION 3) The Application is running smoothly.
+This will start the server in listening mode on port 3000. But Still the web page is not accessible because we haven't setup the EC2 instance to accept request on port 3000
 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(84).png)
 
+To accept connection on port 3000. We'll add new rule to accept connection on port 3000.
 
+                Instance -> Security -> Security Groups -> Inbound Rule
 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(34).png)
+
+##### Running Application on EC2
+
+Now From the terminal run the following command
+
+                sudo docker run -p 3000:3000 -it manoharsingh1025/raws
+
+Now Visit the PUBLICIP:3000/users/index to visit the home page of application. Wow ! The application is running smoothly and successfully on newly created EC2 instance. Now anyone can see our application.
+
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(30).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(31).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(32).png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(33).png)
 
 ## SECTION 4)  YouTube URL
 https://www.youtube.com
 
 
-
 ## SECTION 5) Special Issue 1
 
-#### What happens when reboot instance & what can you do?
+#### There will be an issue when you restart the instance.
 
-When we reboot the instance the IP address changes.
+The IP Address AWS assigns to the instance was selected from dynamic pool. So it changes automatically once the server restarts.
 
-#### Solution:
+#### What we can do to overcome this issue:
 
 
 #### Elastic IP on EC2 Instance
 
-An Elastic IP address is a public IPv4 address. With the help of Elastic IP address we can mask this failure of our instance. This can be done by remapping the address to another instance in our account. Suppose, if our instance does not have a public IP address then, we can associate Elastic IP address  with our instance in order to make it communicate with internet.
+AWS managers their pool of Elastic IP addresses. Which can be assigned to Instances and other running services on AWS Cloud. I sometimes prefer calling Elastic IP as Static IP because it is not changing without admin changes.
 
-AWS impose small hourly charge if an Elastic IP address is not  associated with a running state. It also impose small hourly charge for an instance which is associated with a stopped instance. When we are running our instance we are not charged for one Elastic IP address which is associated with the instance. However, they will charge for any additional Elastic IP address associated with the instance.  
+1. To Allocate new elastic Ip Address to our instance Go to Services -> Elastic IP -> and Click Allocate Elastic IP Address
 
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(23).png)
 
-An Elastic IP address is a static IPv4 address designed for dynamic cloud computing. An Elastic IP address is allocated to EC2 instance until it is released. So, anytime EC2 instance is stop and start (until terminated), it can use same IP address for public access.
+2. Leave the settings as default (Auto Pool of Amazon) and Click Allocate.
 
-1. Select the EC2 instance and in Left side selection panel select "Elastic IPs"
-![screenshot image](screenshot/32.png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(24).png)
 
-2. Select "Allocate Elastic IP address"
-![screenshot image](screenshot/34.png)
+4. Now Select Allocate Elastic IP address
 
-3. Select "Amazon's Pool of IPv4 address" 
-![screenshot image](screenshot/35.png)
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(25).png)
 
-4. Select "Action" drop down and click "Associate Elastic IP address"
-![screenshot image](screenshot/36.png)
+5. Select the reallocation check box for future instance allocation and Click Associate. Congratulations Our instance is running on Static/Elastic IP Address Now.
 
-5. Select one of availabel "Private IP address" and check "Allow this Elastic address to be reassociated" and then click "Associate"
-![screenshot image](screenshot/37.png)
-![screenshot image](screenshot/38.png)
-
-6. Check the EC2 instance's "Details" section for "Elastic IP addresses".
-Also on Left side selection panel select "Elastic IPs" to see details of Elastic IP address
-![screenshot image](screenshot/39.png)
-![screenshot image](screenshot/40.png)
 
 ###### Application Images reference
 
