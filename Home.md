@@ -12,7 +12,7 @@
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
-- [Issue 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
+- [Issue 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#section-5-special-issue-1)
 - [Issue 2 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#Elastic-IP-on-EC2-Instance)
 - [Image Reference](https://github.com/WebSystemProject/R_AWS/wiki#Application-Images-Reference)
 
