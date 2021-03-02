@@ -37,7 +37,7 @@
 
 * By clicking the username (who created the comment), The photo list page will be opened for that user.
 
-YouTube URL Link - https://www.youtube.com
+YouTube URL Link - https://youtu.be/Wn6upLW8vS8
 
 
 GitHub Code Link - https://github.com/WebSystemProject/R_AWS
@@ -392,7 +392,8 @@ Now Visit the PUBLICIP:3000/users/index to visit the home page of application. W
 ![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(33).png)
 
 ## SECTION 4)  YouTube URL
-https://www.youtube.com
+
+https://youtu.be/Wn6upLW8vS8
 
 ## SECTION 5) Special Issue 1
 
