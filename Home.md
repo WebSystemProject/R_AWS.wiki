@@ -12,7 +12,7 @@
 - [Running the Docker Image on AWS EC2](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Final Application](https://github.com/WebSystemProject/R_AWS/wiki#running-application-on-ec2)
 - [Project YouTube URL](https://github.com/WebSystemProject/R_AWS/wiki#section-4--youtube-url)
-- [Issue 1 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#section-5-special-issue-1)
+- [Issue 1 Solution - Exporting Instance Image](https://github.com/WebSystemProject/R_AWS/wiki#section-5-special-issue-1)
 - [Issue 2 Solution - Allocation of Static IP](https://github.com/WebSystemProject/R_AWS/wiki#section-6-special-issue-2)
 - [Image Reference](https://github.com/WebSystemProject/R_AWS/wiki#Application-Images-Reference)
 
@@ -398,10 +398,25 @@ https://www.youtube.com
 
 #### what happens when an instance stops running?
 
+When this happens the data of instance may be lost. 
 
 #### What we can do to overcome this issue:
 
+We can create an image of our existing EC2 instance so if this happens we can create another instance using this copy.
 
+First Go to EC2 Instance and select the instance, for which you want to crate the image copy.
+
+             Actions -> Image and Templates -> Create Image
+
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(85).png)
+
+Now Enter the Image name and fill the description and click Create Image
+
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(86).png)
+
+Now our image is being built and we'll receive an email from AWS when it's done. Now We can create a new instance by replicating this image. So in case our EC2 stops working we can create new one in a jiffy.
+
+![Application](https://github.com/WebSystemProject/R_AWS/blob/main/ImageShot/Screenshot%20(87).png)
 
 ## SECTION 6) Special Issue 2
 
